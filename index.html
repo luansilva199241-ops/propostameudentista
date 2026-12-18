@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta Meu Dentista</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a monthly quote for a dental clinic, clear and trustworthy
+   IDEA   Luan's proposal sheet, same black-and-blue identity
+   PICTURE a phone with the clinic profile beside a rising results chart for paid traffic
+   COLOUR ground #0e0e0f, ink #f4efe8, blue gradient #0b3196→#2b7bf0, accent #8cc8ff
+   TYPE   Archivo expanded 800 for display, Archivo 400 for text
+   LAYOUT laptop: title left, picture right; then two service blocks, investment, conditions; phone: stacked */
+:root{color-scheme:dark;--bg:#0e0e0f;--bg2:#161617;--line:#262b36;--ink:#f4efe8;--mute:#b4b8c2;--g1:#0b3196;--g2:#2b7bf0;--acc:#8cc8ff;--blue:linear-gradient(135deg,var(--g1),var(--g2))}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Archivo",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(5vw,16px)}
+h1,h2,h3{font-stretch:125%;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,54px)}
+h2{font-size:clamp(24px,2.8vw,32px);margin-bottom:22px}
+h3{font-size:18px;line-height:1.25}
+p{margin:0 0 1em}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:18px}
+.logo{font-stretch:125%;font-weight:800;font-size:19px}
+.logo span{color:#4d9bff}
+.ref{font-size:14px;color:var(--mute)}
+.top{padding-block:clamp(36px,6vw,80px)}
+.top .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,64px);align-items:center}
+.for{font-size:15px;color:var(--acc);font-weight:600;margin-bottom:14px}
+.top .lead{font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:54ch;margin-top:18px}
+
+.plan{border-radius:18px;padding:22px 24px;border:1px solid var(--line);background:var(--bg2);overflow:hidden}
+.plan.main{background:var(--blue);border:0}
+.plan small{display:block;font-size:14px;color:var(--mute)}
+.plan.main small{color:#d6e6ff}
+.plan b{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;font-stretch:110%;font-weight:800;font-size:clamp(30px,3.2vw,40px);line-height:1.05;margin:10px 0 12px}
+.plan b em{font-style:normal;font-size:16px;font-stretch:100%;font-weight:600;letter-spacing:0;opacity:.85}
+.plan span{display:block;font-size:14.5px;line-height:1.45;color:var(--mute)}
+.plan.main span{color:#e8f1ff}
+.pic{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin-inline:auto}
+.pic svg{position:absolute;inset:0;width:100%;height:100%}
+section{padding-block:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin-bottom:10px}
+.card ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.card li{margin-bottom:6px}
+.card .big{font-stretch:125%;font-weight:800;font-size:30px;line-height:1;color:var(--acc);margin-bottom:10px;white-space:nowrap}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:16px}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th,td{padding:14px 18px;border-bottom:1px solid var(--line);text-align:left}
+th{font-weight:700;background:var(--bg2)}
+th:not(:first-child),td:not(:first-child){text-align:center;width:22%}
+tr:last-child td{border-bottom:0}
+.y{color:var(--acc);font-weight:700}
+.n{color:#6b7280}
+tfoot td{font-weight:800;font-stretch:115%;background:var(--bg2);white-space:nowrap}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.steps li{position:relative;padding-top:40px}
+.steps li::before{content:"";position:absolute;top:4px;left:0;width:18px;height:18px;border-radius:50%;border:3px solid #4d9bff;background:var(--bg)}
+.steps li::after{content:"";position:absolute;top:12px;left:26px;right:-10px;height:2px;background:#24407a}
+.steps li:last-child::after{display:none}
+.steps b{display:block;font-stretch:115%;margin-bottom:6px}
+.steps span{color:var(--mute);font-size:15px}
+.cond{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px}
+.cond div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.cond div span:first-child{color:var(--mute)}
+.cond div span:last-child{text-align:right;font-weight:600}
+.cta{background:var(--blue);border:0}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px;align-items:center}
+.cta h2{margin:0 0 10px}
+.cta p{margin:0;color:#e8f1ff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;background:#fff;color:#0b3196;font-weight:700;text-decoration:none}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.cta .side{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.cta .side small{color:#d6e6ff;font-size:14px}
+.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:14px}
+.reel{margin:0}
+.reel video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;box-shadow:0 0 0 1px var(--line)}
+.reel figcaption{font-size:14px;color:var(--mute);margin-top:8px;line-height:1.4}
+footer{padding:24px 0;color:var(--mute);font-size:14px}
+@media(max-width:960px){.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:860px){.top .wrap,.cta .wrap{grid-template-columns:minmax(0,1fr)}.pic{max-width:340px}.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:28px}.steps li:nth-child(2)::after{display:none}.cond{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.cols{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.steps li::after{display:none}th,td{padding:12px 10px;font-size:14px}}
+
+.svc2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.sb{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:24px}
+.sb .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--acc);background:#13285a;border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.sb h3{font-size:22px;margin-bottom:6px}
+.sb .sp{color:var(--mute);font-size:15px;margin-bottom:16px}
+.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.big3 div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 12px}
+.big3 b{display:block;font-stretch:115%;font-weight:800;font-size:26px;line-height:1;color:var(--acc);white-space:nowrap}
+.big3 span{display:block;font-size:13.5px;color:var(--mute);margin-top:6px;line-height:1.3}
+.chk{list-style:none;margin:0;padding:0}
+.chk li{position:relative;padding:8px 0 8px 26px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+.chk li::before{content:"";position:absolute;left:2px;top:14px;width:12px;height:7px;border-left:2.5px solid #4d9bff;border-bottom:2.5px solid #4d9bff;transform:rotate(-45deg)}
+.chk li b{color:var(--ink);font-weight:600}
+.ph{margin-top:14px}
+.ph h4{font-size:15px;font-weight:700;color:var(--ink);margin:16px 0 4px;font-stretch:110%}
+.ph h4 span{color:var(--acc);font-weight:600;font-stretch:100%;font-size:13px;margin-left:6px}
+.note2{margin-top:14px;padding:12px 14px;border:1px dashed #2e3d5c;border-radius:12px;font-size:14.5px;color:var(--mute)}
+.note2 b{color:var(--ink)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;max-width:1000px}
+.plan{border-radius:18px;padding:22px 24px;border:1px solid var(--line);background:var(--bg2);overflow:hidden}
+.plan.main{background:var(--blue);border:0}
+.plan small{display:block;font-size:14px;color:var(--mute)}
+.plan.main small{color:#d6e6ff}
+.plan b{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;font-stretch:110%;font-weight:800;font-size:clamp(30px,3.2vw,40px);line-height:1.05;margin:10px 0 12px}
+.plan b em{font-style:normal;font-size:16px;font-stretch:100%;font-weight:600;opacity:.85}
+.plan span{display:block;font-size:14.5px;line-height:1.45;color:var(--mute)}
+.plan.main span{color:#e8f1ff}
+@media(max-width:860px){.svc2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.big3{grid-template-columns:minmax(0,1fr)}}
+
+.sb .tag.opt{background:transparent;border:1px dashed #4d9bff}
+.plan.optp{border:1px dashed #4d9bff}
+.plan.optp small{color:var(--acc)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">Luan<span>.</span>Silva</div><div class="ref">Proposta comercial · 18/12/2026</div></div></header>
+
+<div class="top"><div class="wrap">
+  <div>
+    <div class="for">Para Meu Dentista · @meudentistaa</div>
+    <h1>Social media para a Meu Dentista</h1>
+    <p class="lead">Conteúdo constante com a cara da clínica e, como opcional, anúncios que levam novos pacientes direto para o WhatsApp. Uma estratégia para transformar os mais de 8.000 sorrisos que vocês já cuidaram em autoridade e agenda cheia.</p>
+  </div>
+  <div class="pic" role="img" aria-label="Ilustração de um celular com o perfil da clínica ao lado de um gráfico de resultados subindo">
+    <svg viewBox="0 0 400 400">
+      <defs>
+        <linearGradient id="bl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3196"/><stop offset="1" stop-color="#2b7bf0"/></linearGradient>
+        <g id="tile"><rect width="40" height="50" rx="4"/></g>
+      </defs>
+      <ellipse cx="200" cy="372" rx="170" ry="12" fill="#000" opacity=".5"/>
+      <g transform="translate(206 70)">
+        <rect width="170" height="230" rx="18" fill="#161a24" stroke="#2e3d5c"/>
+        <text x="16" y="30" font-size="12" font-weight="700" fill="#b4b8c2">Novos contatos no WhatsApp</text>
+        <g fill="url(#bl)">
+          <rect x="18" y="160" width="22" height="50" rx="4" opacity=".55"/><rect x="48" y="140" width="22" height="70" rx="4" opacity=".7"/>
+          <rect x="78" y="118" width="22" height="92" rx="4" opacity=".85"/><rect x="108" y="88" width="22" height="122" rx="4"/><rect x="138" y="56" width="22" height="154" rx="4"/>
+        </g>
+        <path d="M29 150 L59 128 L89 106 L119 74 L149 42" fill="none" stroke="#8cc8ff" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="149" cy="42" r="6" fill="#8cc8ff"/>
+      </g>
+      <g transform="translate(30 30) rotate(-5 80 160)">
+        <rect width="160" height="310" rx="26" fill="#1c1f27"/>
+        <rect x="8" y="8" width="144" height="294" rx="20" fill="#f4efe8"/>
+        <rect x="60" y="14" width="40" height="8" rx="4" fill="#1c1f27"/>
+        <circle cx="38" cy="58" r="17" fill="url(#bl)"/>
+        <path d="M31 52 q7 -6 14 0 q-1 12 -4 14 q-2 -4 -3 -4 q-1 0 -3 4 q-3 -2 -4 -14z" fill="#fff"/>
+        <text x="62" y="54" font-size="11" font-weight="800" fill="#0e0e0f" style="font-stretch:125%">meudentista</text>
+        <rect x="62" y="60" width="62" height="6" rx="3" fill="#c9cfdb"/>
+        <rect x="20" y="86" width="120" height="22" rx="8" fill="url(#bl)"/>
+        <text x="80" y="101" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">Agendar consulta</text>
+        <g fill="url(#bl)"><use href="#tile" x="16" y="120"/><use href="#tile" x="60" y="120" fill="#0b3196"/><use href="#tile" x="104" y="120" fill="#5d9dff"/>
+        <use href="#tile" x="16" y="174" fill="#0b3196"/><use href="#tile" x="60" y="174" fill="#5d9dff"/><use href="#tile" x="104" y="174"/>
+        <use href="#tile" x="16" y="228" fill="#5d9dff"/><use href="#tile" x="60" y="228"/><use href="#tile" x="104" y="228" fill="#0b3196"/></g>
+        <circle cx="80" cy="145" r="9" fill="#fff" opacity=".9"/><path d="M77 140 l8 5 -8 5z" fill="#2b7bf0"/>
+      </g>
+    </svg>
+  </div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>O que está incluso</h2>
+  <div class="svc2">
+    <div class="sb">
+      <span class="tag">Serviço principal</span>
+      <h3>Social media</h3>
+      <p class="sp">Produção de conteúdo e gestão completa do Instagram da clínica.</p>
+      <div class="big3">
+        <div><b>8</b><span>vídeos por mês</span></div>
+        <div><b>4</b><span>artes por mês</span></div>
+        <div><b>3</b><span>stories por dia</span></div>
+      </div>
+      <ul class="chk">
+        <li><b>Roteiros feitos e enviados previamente</b> para aprovação</li>
+        <li><b>1 gravação por mês</b> para captar o conteúdo do período</li>
+        <li><b>Criação de copy</b> para legendas, stories e chamadas</li>
+        <li><b>Gestão do perfil</b> no Instagram: publicação, organização, bio e destaques</li>
+        <li><b>Relatório orgânico mensal</b> com alcance, seguidores e o que mais performou</li>
+      </ul>
+    </div>
+    <div class="sb">
+      <span class="tag opt">Opcional</span>
+      <h3>Tráfego pago</h3>
+      <p class="sp">Anúncios para atrair novos pacientes e medir de onde vem cada contato.</p>
+      <div class="ph">
+        <h4>1. Setup <span>primeiro mês</span></h4>
+        <ul class="chk">
+          <li>Reunião de kick-off: objetivo, público, oferta, região e verba</li>
+          <li>Diagnóstico das contas e campanhas atuais</li>
+          <li>Organização dos acessos (Business Manager, Instagram, Google Ads)</li>
+          <li>Planejamento de mídia: estrutura, divisão de verba e metas</li>
+          <li>Criação dos públicos (interesses, remarketing e semelhantes)</li>
+        </ul>
+        <h4>2. Gestão de campanhas</h4>
+        <ul class="chk">
+          <li>Meta Ads: campanhas de WhatsApp, cadastro, conversão, perfil e reconhecimento de marca</li>
+          <li>Otimização contínua: pausa do que não performa, reforço do que performa e ajuste de verba</li>
+        </ul>
+        <h4>3. Rastreamento</h4>
+        <ul class="chk">
+          <li>Pixel da Meta e API de Conversões</li>
+          <li>Eventos de contato, cadastro, WhatsApp e compra</li>
+          <li>Conversões do Google Ads e GA4</li>
+          <li>UTMs para saber de onde vem cada contato</li>
+        </ul>
+        <h4>4. Acompanhamento</h4>
+        <ul class="chk">
+          <li>Relatório mensal de resultados</li>
+          <li>Reunião mensal com o plano do mês seguinte</li>
+          <li>Atualizações rápidas durante o mês</li>
+          <li>Suporte em dias úteis pelo grupo</li>
+        </ul>
+      </div>
+      <p class="note2"><b>Não está incluso:</b> verba dos anúncios, paga direto às plataformas.</p>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Como funciona</h2>
+  <ol class="steps">
+    <li><b>Aprovação</b><span>Confirmação do serviço, com ou sem tráfego pago, e pagamento inicial.</span></li>
+    <li><b>Planejamento</b><span>Calendário do mês, roteiros enviados para aprovação e setup dos anúncios.</span></li>
+    <li><b>Gravação</b><span>Um dia de gravação por mês para captar todo o conteúdo.</span></li>
+    <li><b>Publicação e resultados</b><span>Conteúdo no ar, campanhas otimizadas e relatório no fim do mês.</span></li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Investimento</h2>
+  <div class="plans">
+    <div class="plan main"><small>Social media</small><b>R$ 500<em>/mês</em></b><span>Conteúdo, copy, gestão do perfil e relatório orgânico.</span></div>
+    <div class="plan optp"><small>Opcional · Tráfego pago</small><b>+ R$ 700<em>/mês</em></b><span>Setup, gestão de campanhas, rastreamento e acompanhamento. Contratado junto com o social media, o total fica em R$ 1.200/mês.</span></div>
+  </div>
+  <p style="color:var(--mute);font-size:15px;margin-top:16px">O tráfego pago é opcional e pode ser incluído agora ou depois. A verba dos anúncios não está inclusa nos valores.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Condições</h2>
+  <div class="cond">
+    <div><span>Início do serviço</span><span>Mediante pagamento inicial</span></div>
+    <div><span>Pagamento</span><span>Mensal, via Pix ou transferência</span></div>
+    <div><span>Ajustes no conteúdo</span><span>2 rodadas por publicação</span></div>
+    <div><span>Verba de anúncios</span><span>Paga direto às plataformas</span></div>
+    <div><span>Gravação</span><span>1 dia por mês</span></div>
+    <div><span>Validade da proposta</span><span>7 dias, até 25/12/2026</span></div>
+  </div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <div><h2>Vamos começar?</h2><p>É só confirmar, com ou sem o tráfego pago, que eu já monto o calendário do primeiro mês.</p></div>
+  <div class="side"><a class="btn" href="https://wa.me/5581987449704?text=Ol%C3%A1%20Luan%2C%20quero%20aprovar%20a%20proposta%20de%20social%20media%20da%20Meu%20Dentista.">Aprovar pelo WhatsApp</a><small>(81) 98744-9704</small></div>
+</div></section>
+
+<footer><div class="wrap">Luan Silva · Estratégia, conteúdo e direção criativa</div></footer>
+</body>
+</html>
